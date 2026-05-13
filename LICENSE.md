@@ -1,4 +1,4 @@
-# 
+# Enhance MindManager for Windows with top MindManager for Windows Extension | cloud-sync + export-options, the #1 extension. Includes cloud-sync and export-options for a smoother
 
 
 
